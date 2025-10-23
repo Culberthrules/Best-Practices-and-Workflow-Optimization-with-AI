@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Base pricing card styles */
+.pricing-card {
+    width: 300px;
+    margin: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px #ccc;
+    padding: 20px;
+    text-align: left;
+    border-radius: 8px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.pricing-card .title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.pricing-card .price {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.pricing-card .features {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+.pricing-card .features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.pricing-card .btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Pricing tiers */
+.pricing-card.basic {
+    border-top: 4px solid #4CAF50;
+}
+
+.pricing-card.basic .price {
+    color: #4CAF50;
+}
+
+.pricing-card.basic .btn {
+    background: #4CAF50;
+    color: white;
+}
+
+.pricing-card.basic .btn:hover {
+    background: #45a049;
+}
+
+.pricing-card.pro {
+    border-top: 4px solid #2196F3;
+}
+
+.pricing-card.pro .price {
+    color: #2196F3;
+}
+
+.pricing-card.pro .btn {
+    background: #2196F3;
+    color: white;
+}
+
+.pricing-card.pro .btn:hover {
+    background: #1976D2;
+}
+
+.pricing-card.enterprise {
+    border-top: 4px solid #9C27B0;
+}
+
+.pricing-card.enterprise .price {
+    color: #9C27B0;
+}
+
+.pricing-card.enterprise .btn {
+    background: #9C27B0;
+    color: white;
+}
+
+.pricing-card.enterprise .btn:hover {
+    background: #7B1FA2;
+}
+
+/* Container for pricing cards */
+.pricing-container {
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="pricing-container">
+    <!-- Basic Plan -->
+    <div class="pricing-card basic">
+        <h2 class="title">Basic Plan</h2>
+        <p class="price">$9.99 /month</p>
+        <ul class="features">
+            <li>1 GB Storage</li>
+            <li>Basic Support</li>
+            <li>All Core Features</li>
+        </ul>
+        <button class="btn">Start Trial</button>
+    </div>
+
+    <!-- Pro Plan -->
+    <div class="pricing-card pro">
+        <h2 class="title">Pro Plan</h2>
+        <p class="price">$19.99 /month</p>
+        <ul class="features">
+            <li>10 GB Storage</li>
+            <li>Priority Support</li>
+            <li>All Core Features</li>
+            <li>Advanced Analytics</li>
+        </ul>
+        <button class="btn">Start Trial</button>
+    </div>
+
+    <!-- Enterprise Plan -->
+    <div class="pricing-card enterprise">
+        <h2 class="title">Enterprise Plan</h2>
+        <p class="price">$29.99 /month</p>
+        <ul class="features">
+            <li>100 GB Storage</li>
+            <li>24/7 Support</li>
+            <li>All Core Features</li>
+            <li>Advanced Analytics</li>
+            <li>Custom Integration</li>
+        </ul>
+        <button class="btn">Contact Sales</button>
+    </div>
+</div>
+
+</body>
+</html>
